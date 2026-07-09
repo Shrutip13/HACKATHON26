@@ -1,0 +1,17 @@
+{
+    "total_trips": 100000,
+    "average_environment_risk": 29.34,
+    "maximum_environment_risk": 71.82,
+    "minimum_environment_risk": 9.09,
+    "high_risk_trips": 1407,
+    "low_risk_trips": 34265,
+    "critical_trips": 0,
+    "average_aqi": 135.02,
+    "average_temperature": 28.07,
+    "average_visibility": 712.21,
+    "waterlogged_trips": 18074,
+    "blackspot_trips": 11832,
+    "construction_zone_trips": 9956,
+    "total_areas": 12,
+    "total_roads": 12
+}
