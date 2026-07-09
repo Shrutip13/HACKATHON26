@@ -5,6 +5,7 @@ import pandas as pd
 from sklearn.preprocessing import MinMaxScaler
 
 
+<<<<<<< HEAD
 FEATURES = [
     "harsh_brake_count",
     "harsh_acceleration_count",
@@ -89,6 +90,53 @@ def calculate_risk(dataset, personal_baseline, population_baseline):
         context_score * 0.20 +
 
         anomaly_score * 10 * 0.20
+=======
+def generate_risk_score(df):
+
+    # -----------------------------
+    # Behaviour Score
+    # -----------------------------
+
+    behaviour = (
+
+        df["harsh_brake_count"] * 3 +
+
+        df["harsh_acceleration_count"] * 2 +
+
+        df["speeding_events"] * 4 +
+
+        df["lane_departure_count"] * 5 +
+
+        df["distraction_events"] * 5 +
+
+        df["following_distance_violations"] * 3
+
+    )
+
+    # -----------------------------
+    # Stability Score
+    # -----------------------------
+
+    stability = (
+
+        df["steering_variance"] * 10 +
+
+        df["throttle_variance"] * 10
+
+    )
+
+    # -----------------------------
+    # Final Raw Score
+    # -----------------------------
+
+    raw_score = (
+
+        behaviour * 0.6 +
+
+        df["context_severity"] * 2 +
+
+        stability
+>>>>>>> origin/main
 
     )
 
@@ -111,6 +159,7 @@ if __name__ == "__main__":
         project_root /
         "data" /
         "processed" /
+<<<<<<< HEAD
         "driver_dataset_anomaly.csv"
     )
 
@@ -136,10 +185,20 @@ if __name__ == "__main__":
     )
 
     labeled.to_csv(
+=======
+        "driver_dataset.csv"
+    )
+
+    labeled = generate_risk_score(dataset)
+
+    labeled.to_csv(
+
+>>>>>>> origin/main
         project_root /
         "data" /
         "processed" /
         "driver_dataset_labeled.csv",
+<<<<<<< HEAD
         index=False
     )
 
@@ -156,5 +215,19 @@ if __name__ == "__main__":
     )
 
     print("\nStatistics\n")
+=======
+
+        index=False
+
+    )
+
+    print(labeled[[
+        "driver_id",
+        "trip_id",
+        "risk_score"
+    ]].head())
+
+    print("\nRisk Score Statistics\n")
+>>>>>>> origin/main
 
     print(labeled["risk_score"].describe())

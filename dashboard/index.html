@@ -1,0 +1,268 @@
+    <!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>Driver Risk Intelligence</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>
+
+🚗 Driver Risk Intelligence Platform
+
+</h1>
+
+<div class="top-actions">
+
+<button id="themeBtn">
+
+🌙
+
+</button>
+
+<button onclick="refreshDashboard()">
+
+Refresh
+
+</button>
+
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+
+<h3>Total Trips</h3>
+
+<h1 id="tripCount">0</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Average Risk</h3>
+
+<h1 id="avgRisk">0%</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Average AQI</h3>
+
+<h1 id="avgAQI">0</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Waterlogging</h3>
+
+<h1 id="waterTrips">0</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Blackspots</h3>
+
+<h1 id="blackspots">0</h1>
+
+</div>
+
+<div class="card">
+
+<h3>Temperature</h3>
+
+<h1 id="temp">0°C</h1>
+
+</div>
+
+</section>
+
+<section class="grid2">
+
+<div class="chart-card">
+
+<h2>
+
+Environment Risk Trend
+
+</h2>
+
+<canvas id="riskChart"></canvas>
+
+</div>
+
+<div class="chart-card">
+
+<h2>
+
+Top Dangerous Areas
+
+</h2>
+
+<canvas id="areaChart"></canvas>
+
+</div>
+
+</section>
+
+<section class="grid2">
+
+<div class="chart-card">
+
+<h2>
+
+Weather Distribution
+
+</h2>
+
+<canvas id="weatherChart"></canvas>
+
+</div>
+
+<div class="chart-card">
+
+<h2>
+
+Road Quality
+
+</h2>
+
+<canvas id="roadChart"></canvas>
+
+</div>
+
+</section>
+
+<section class="grid2">
+
+<div class="chart-card">
+
+<h2>
+
+AQI by Area
+
+</h2>
+
+<canvas id="aqiChart"></canvas>
+
+</div>
+
+<div class="chart-card">
+
+<h2>
+
+Traffic Density
+
+</h2>
+
+<canvas id="trafficChart"></canvas>
+
+</div>
+
+</section>
+
+<section class="grid2">
+
+<div class="chart-card">
+
+<h2>
+
+Waterlogging Areas
+
+</h2>
+
+<canvas id="waterChart"></canvas>
+
+</div>
+
+<div class="chart-card">
+
+<h2>
+
+Risk Distribution
+
+</h2>
+
+<canvas id="pieChart"></canvas>
+
+</div>
+
+</section>
+
+<section class="grid2">
+
+<div class="chart-card">
+
+<h2>
+
+Dangerous Roads
+
+</h2>
+
+<canvas id="roadDangerChart"></canvas>
+
+</div>
+
+<div class="chart-card">
+
+<h2>
+
+Live Risk Indicator
+
+</h2>
+
+<div class="risk-circle">
+
+<div id="liveRisk">
+
+0%
+
+</div>
+
+</div>
+
+<p id="riskLevel">
+
+Safe
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+Driver Risk Intelligence Platform
+
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
