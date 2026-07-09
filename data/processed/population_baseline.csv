@@ -1,0 +1,9 @@
+,0
+harsh_brake_count,3.6575
+harsh_acceleration_count,2.791
+speeding_events,2.9645
+lane_departure_count,2.4265
+distraction_events,2.4055
+following_distance_violations,1.5515
+steering_variance,0.523063
+throttle_variance,0.6125585
